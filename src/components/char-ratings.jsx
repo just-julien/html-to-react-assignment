@@ -1,4 +1,4 @@
-import characterRatings from "./char-ratings.js"; // this imports your data array
+import characterRatings from "./char-ratings.js";
 import "./char-ratings.css";
 
 export default function CharRatings() {
