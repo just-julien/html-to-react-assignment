@@ -2,6 +2,10 @@ import characterRatings from "./char-ratings.js";
 import "./char-ratings.css";
 
 export default function CharRatings() {
+  const topCharacters = [...characterRatings]
+    .sort((a, b) => b.votes - a.votes)
+    .slice(0, 5);
+
   return (
     <section id="character-ratings">
       <h4>Top Characters</h4>
@@ -14,7 +18,7 @@ export default function CharRatings() {
           </tr>
         </thead>
         <tbody>
-          {characterRatings.map((char, index) => (
+          {topCharacters.map((char, index) => (
             <tr key={index} className={index % 2 === 0 ? "dark" : "light"}>
               <td>{char.name}</td>
               <td>{char.skillset.join(", ")}</td>

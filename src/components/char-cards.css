@@ -3,9 +3,7 @@
   min-height: 33vh;
   background-color: white;
   border-radius: 5px;
-  margin-top: 20px;
-  margin-left: auto;
-  margin-right: auto;
+  margin: 20px auto;
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
@@ -17,39 +15,48 @@
 .card {
   min-height: 250px;
   width: 200px;
-  margin-top: 10px;
+  margin: 10px;
   border: 3px solid black;
   border-radius: 5px;
-  margin: 10px;
-  position: relative;
+  position: relative; 
   overflow: hidden;
+}
+
+.card .image-container {
+  position: relative; 
 }
 
 .card img {
   width: 100%;
-  height: auto;
   display: block;
 }
 
-.card h3 {
-  font-size: 30px;
-  color: white;
-}
-
-.card h4 {
-  font-size: 20px;
-  color: white;
-}
-
 .card-titles {
-  background-color: #00000033;
-  font-size: 30px;
+  background-color: #00000033; 
+  font-size: 30px; 
   position: absolute;
-  top: 0;
+  top: 0; 
+  width: 100%;
   z-index: 1;
   word-wrap: break-word;
-  width: 100%;
   text-align: left;
   color: white;
+  padding: 0;
+}
+
+.card-titles h3 {
+  font-size: 30px;
+  margin: 0;
+}
+
+.card-titles h4 {
+  font-size: 20px;
+  margin: 0;
+}
+
+.card .card-background {
+  font-size: 16px; 
+  color: black;
+  margin: 0;
   padding: 0;
 }
